@@ -1,0 +1,450 @@
+/* ==========================
+   RESET
+========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:linear-gradient(
+    180deg,
+    #cbdcf2,
+    #eef5ff,
+    #ffffff
+    );
+    color:#1e293b;
+    overflow-x:hidden;
+}
+
+/* ==========================
+   DECORATIVE SHAPES
+========================== */
+
+.circle{
+    position:fixed;
+    border-radius:50%;
+    z-index:-1;
+    opacity:.15;
+}
+
+.circle1{
+    width:250px;
+    height:250px;
+    background:#60a5fa;
+    top:-50px;
+    left:-50px;
+}
+
+.circle2{
+    width:180px;
+    height:180px;
+    background:#2563eb;
+    bottom:50px;
+    right:-40px;
+}
+
+.circle3{
+    width:120px;
+    height:120px;
+    background:#93c5fd;
+    top:50%;
+    left:5%;
+}
+
+/* ==========================
+   NAVIGATION
+========================== */
+
+nav{
+    position:fixed;
+    top:0;
+    width:100%;
+    background:white;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:18px 7%;
+    box-shadow:0 5px 20px rgba(0,0,0,.08);
+    z-index:999;
+}
+
+.logo{
+    font-family:'Playfair Display',serif;
+    color:#2563eb;
+    font-size:1.8rem;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+    gap:20px;
+}
+
+nav a{
+    text-decoration:none;
+    color:#334155;
+    font-weight:500;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:#2563eb;
+}
+
+/* ==========================
+   HERO
+========================== */
+
+.hero{
+    min-height:100vh;
+    padding:120px 10%;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:60px;
+}
+
+.hero-text{
+    flex:1;
+}
+
+.hero-text h1{
+    font-family:'Playfair Display',serif;
+    font-size:4rem;
+    color:#0f172a;
+    margin-bottom:20px;
+}
+
+.hero-text h3{
+    color:#2563eb;
+    margin-bottom:20px;
+}
+
+.quote{
+    font-style:italic;
+    font-size:1.1rem;
+    line-height:1.8;
+    margin-bottom:30px;
+}
+
+.hero-image{
+    flex:1;
+}
+
+.hero-image img{
+    width:100%;
+    border-radius:30px;
+    box-shadow:0 20px 40px rgba(0,0,0,.15);
+}
+
+/* ==========================
+   BUTTONS
+========================== */
+
+.btn{
+    display:inline-block;
+    padding:14px 28px;
+    background:#2563eb;
+    color:white;
+    text-decoration:none;
+    border-radius:30px;
+    transition:.3s;
+    font-weight:500;
+}
+
+.btn:hover{
+    background:#1d4ed8;
+    transform:translateY(-3px);
+}
+
+/* ==========================
+   PREVIEW SECTION
+========================== */
+
+.preview{
+    padding:100px 12%;
+    text-align:center;
+}
+
+.preview h2{
+    font-family:'Playfair Display',serif;
+    font-size:2.5rem;
+    margin-bottom:25px;
+    color:#0f172a;
+}
+
+.preview p{
+    max-width:900px;
+    margin:auto;
+    margin-bottom:15px;
+    line-height:1.9;
+}
+
+/* ==========================
+   CHAPTER CARDS
+========================== */
+
+.chapters{
+    padding:50px 10%;
+    display:flex;
+    gap:30px;
+    flex-wrap:wrap;
+    justify-content:center;
+}
+
+.chapter-card{
+    background:white;
+    width:350px;
+    border-radius:25px;
+    overflow:hidden;
+    box-shadow:0 10px 30px rgba(0,0,0,.1);
+    transition:.3s;
+}
+
+.chapter-card:hover{
+    transform:translateY(-10px);
+}
+
+.chapter-card img{
+    width:100%;
+    height:230px;
+    object-fit:cover;
+}
+
+.chapter-card h3{
+    padding:20px;
+    color:#2563eb;
+}
+
+.chapter-card p{
+    padding:0 20px 20px;
+    line-height:1.7;
+}
+
+.chapter-card a{
+    display:block;
+    text-align:center;
+    background:#2563eb;
+    color:white;
+    text-decoration:none;
+    padding:15px;
+}
+
+/* ==========================
+   GOALS
+========================== */
+
+.goals{
+    padding:100px 10%;
+    text-align:center;
+}
+
+.goals h2{
+    font-family:'Playfair Display',serif;
+    margin-bottom:50px;
+}
+
+.goals-container{
+    display:flex;
+    gap:30px;
+    flex-wrap:wrap;
+    justify-content:center;
+}
+
+.goal-box{
+    background:white;
+    padding:35px;
+    border-radius:25px;
+    width:300px;
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+}
+
+/* ==========================
+   PAGE HEADER
+========================== */
+
+.page-header{
+    padding-top:150px;
+    padding-bottom:60px;
+    text-align:center;
+}
+
+.page-header h1{
+    font-family:'Playfair Display',serif;
+    font-size:3rem;
+    color:#0f172a;
+    margin-bottom:20px;
+}
+
+.page-header p{
+    color:#64748b;
+}
+
+/* ==========================
+   STORY SECTIONS
+========================== */
+
+.story-section{
+    padding:50px 10%;
+    display:flex;
+    align-items:center;
+    gap:50px;
+}
+
+.reverse{
+    flex-direction:row-reverse;
+}
+
+.story-image{
+    flex:1;
+}
+
+.story-image img{
+    width:100%;
+    border-radius:25px;
+    box-shadow:0 15px 30px rgba(0,0,0,.12);
+}
+
+.story-text{
+    flex:1;
+}
+
+.story-text h2{
+    font-family:'Playfair Display',serif;
+    color:#2563eb;
+    margin-bottom:20px;
+}
+
+.story-text p{
+    line-height:1.9;
+    margin-bottom:15px;
+}
+
+/* ==========================
+   CHAPTER BUTTONS
+========================== */
+
+.chapter-buttons{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+/* ==========================
+   GALLERY PAGE
+========================== */
+
+.gallery-page{
+    padding:60px 10%;
+}
+
+.gallery-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:20px;
+}
+
+.gallery-grid img{
+    width:100%;
+    height:320px;
+    object-fit:cover;
+    border-radius:20px;
+    box-shadow:0 10px 25px rgba(0,0,0,.12);
+    transition:.3s;
+}
+
+.gallery-grid img:hover{
+    transform:scale(1.03);
+}
+
+/* ==========================
+   FOOTER
+========================== */
+
+footer{
+    margin-top:80px;
+    background:#0f172a;
+    color:white;
+    text-align:center;
+    padding:50px 20px;
+}
+
+footer h3{
+    margin-bottom:15px;
+    font-family:'Playfair Display',serif;
+}
+
+footer p{
+    line-height:1.8;
+}
+
+.copyright{
+    margin-top:20px;
+    color:#cbd5e1;
+}
+
+/* ==========================
+   RESPONSIVE
+========================== */
+
+@media(max-width:1000px){
+
+    .hero{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    .story-section{
+        flex-direction:column;
+    }
+
+    .reverse{
+        flex-direction:column;
+    }
+
+    .gallery-grid{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    nav{
+        flex-direction:column;
+        gap:15px;
+    }
+
+    nav ul{
+        flex-wrap:wrap;
+        justify-content:center;
+    }
+}
+
+@media(max-width:700px){
+
+    .hero-text h1{
+        font-size:2.7rem;
+    }
+
+    .page-header h1{
+        font-size:2.2rem;
+    }
+
+    .gallery-grid{
+        grid-template-columns:1fr;
+    }
+
+    .chapter-card{
+        width:100%;
+    }
+
+    .goal-box{
+        width:100%;
+    }
+}
